@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hội thảo SHTT 2026 | IUH</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body id="dau-trang">
+
+    <!--1. HEADER-->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container py-1">
+            <a href="#dau-trang" class="navbar-brand d-flex align-items-center text-decoration-none">
+                <img src="img/logo-iuh.png" alt="Logo IUH" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center mt-3 mt-lg-0 gap-2">
+                    <li class="nav-item">
+                        <a href="#gioi-thieu" class="nav-link">Giới thiệu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#chuong-trinh" class="nav-link">Chương trình</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#lien-he" class="nav-link">Liên hệ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="btn btn-primary">Đăng ký tham dự</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--2. BANNER-->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <!-- Cột trái -->
+                <div class="col-12 col-lg-7">
+                    <span class="eyebrow eyebrow-light">
+                        —Hội thảo Sở hữu trí tuệ 2026
+                    </span>
+                    <h1 class="display-5 fw-bold mb-3">
+                        Chuyển hóa kết quả nghiên cứu thành
+                        <span class="text-cyan-accent">tài sản trí tuệ</span>
+                    </h1>
+                    <h3 class="fw-light eyebrow">— Bảo hộ và khai thác</h3>
+                    <p class="lead text-white-50 mb-4">
+                        Kết nối tri thức, bảo vệ sáng tạo và khai mở giá trị từ nghiên cứu khoa học cùng chuyên gia Cục
+                        Sở hữu trí tuệ.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-3">
+                        <a href="#" class="btn btn-gold">Đăng ký tham dự</a>
+                        <a href="#chuong-trinh"
+                            class="btn btn-outline-light px-4 py-2 d-inline-flex align-items-center">
+                            Xem chương trình
+                        </a>
+                    </div>
+                    <p class="small text-white-50 mb-0">
+                        Hạn đăng ký: <strong class="text-white">12/12/2026</strong>
+                    </p>
+                </div>
+                <!-- Cột phải -->
+                <div class="col-12 col-lg-5">
+                    <div class="hero-card">
+                        <div class="small text-uppercase fw-semibold text-cyan-accent mb-3"
+                            style="letter-spacing: 0.1em">
+                            Thời gian & Địa điểm
+                        </div>
+                        <div class="row align-items-center g-3 pb-3 mb-3 border-bottom border-light">
+                            <div class="col-auto">
+                                <div class="hero-day">17</div>
+                            </div>
+                            <div class="col">
+                                <div class="fw-semibold fs-5">Tháng 12 · 2026</div>
+                                <div class="text-white-50">Thứ Năm</div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="small text-white-50">Thời gian diễn ra</div>
+                            <div class="fw-semibold fs-5">07:30 – 16:00</div>
+                        </div>
+                        <div>
+                            <div class="small text-white-50">Địa điểm</div>
+                            <div class="fw-semibold">Hội trường E3.2</div>
+                            <div class="text-white-50 small">Trường Đại học Công nghiệp TP. Hồ Chí Minh</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--3. THÔNG TIN NHANH-->
+    <section class="quick-info-strip py-3">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-12 col-md-8">
+                    <span class="small text-uppercase fw-bold me-2" style="color: var(--navy-900);">Địa điểm:</span>
+                    <span class="text-slate">Hội trường E3.2 · 12 Nguyễn Văn Bảo, phường Hạnh Thông, TP. Hồ Chí
+                        Minh</span>
+                </div>
+                <div class="col-12 col-md-4 text-md-end">
+                    <div class="d-inline-block px-3 py-2 rounded-3 border" style="background-color: #e3ecf5; border-color: #c5d7ea !important;">
+                        <span class="small text-uppercase fw-bold me-2" style="color: var(--navy-900);">Quy mô dự kiến:</span>
+                        <span class="fw-semibold" style="color: var(--navy-900);">300 – 400 đại biểu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--4.  GIỚI THIỆU-->
+    <section id="gioi-thieu" class="py-5 bg-white">
+        <div class="container">
+            <!-- Hàng 1: Tiêu đề & Mô tả -->
+            <div class="row justify-content-between align-items-end g-4 mb-5">
+                <div class="col-12 col-lg-6">
+                    <span class="eyebrow">Từ nghiên cứu đến ứng dụng</span>
+                    <h2 class="h1 fw-bold mb-0" style="color: var(--navy-900);">Để mỗi ý tưởng có cơ hội trở thành tài sản.</h2>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <p class="text-slate mb-0">
+                        Hội thảo hướng đến sinh viên, cán bộ, giảng viên Trường Đại học Công nghiệp TP. Hồ Chí Minh,
+                        đại biểu từ các cơ sở giáo dục thuộc mạng lưới <strong>TISC</strong> (Trung tâm Hỗ trợ Công nghệ
+                        và Đổi mới sáng tạo)
+                        cùng khách mời quan tâm đến bảo hộ và khai thác tài sản trí tuệ.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Hàng 2: Nhãn Phối hợp tổ chức -->
+            <div class="row mb-3">
+                <div class="col-12">
+                    <span class="eyebrow mb-0">Phối hợp tổ chức</span>
+                </div>
+            </div>
+
+            <!-- Hàng 3: 2 cột Đơn vị tổ chức -->
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <div class="p-4 border rounded-3 h-100" style="background-color: var(--bg-ice); border-color: var(--border-light) !important;">
+                        <div class="row align-items-center g-3">
+                            <div class="col-auto">
+                                <img src="img/logo-iuh.png" alt="Logo IUH" class="organizer-logo">
+                            </div>
+                            <div class="col">
+                                <h3 class="h5 fw-bold mb-1" style="color: var(--navy-900);">Trường Đại học Công nghiệp TP. Hồ Chí Minh</h3>
+                                <p class="text-slate small mb-0">Industrial University of Ho Chi Minh City</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="p-4 border rounded-3 h-100" style="background-color: var(--bg-ice); border-color: var(--border-light) !important;">
+                        <div class="row align-items-center g-3">
+                            <div class="col-auto">
+                                <div class="organizer-badge">IPVN</div>
+                            </div>
+                            <div class="col">
+                                <h3 class="h5 fw-bold mb-1" style="color: var(--navy-900);">Cục Sở hữu trí tuệ</h3>
+                                <p class="text-slate small mb-0">Bộ Khoa học và Công nghệ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--5. NỘI DUNG TRỌNG TÂM-->
+    <section class="py-5" style="background-color: var(--bg-ice);">
+        <div class="container">
+            <!-- Hàng tiêu đề -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <span class="eyebrow">Nội dung trọng tâm</span>
+                    <h2 class="h1 fw-bold mb-0" style="color: var(--navy-900);">Bảo hộ đúng. Khai thác hiệu quả.</h2>
+                </div>
+            </div>
+
+            <!-- Hàng 3 cột nội dung -->
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="topic-card">
+                        <div class="topic-icon">
+                            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Lộ trình bảo hộ</h3>
+                        <p class="text-slate mb-0">
+                            Điều kiện, thủ tục và những sai lầm thường gặp khi bảo hộ sáng chế, giải pháp hữu ích,
+                            kiểu dáng công nghiệp và nhãn hiệu.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="topic-card">
+                        <div class="topic-icon">
+                            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Quyền sở hữu kết quả nghiên cứu</h3>
+                        <p class="text-slate mb-0">
+                            Xác định quyền sở hữu trong hợp tác giữa sinh viên, giảng viên và doanh nghiệp:
+                            đồ án, thực tập, đề tài nghiên cứu và ý tưởng khởi nghiệp.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="topic-card">
+                        <div class="topic-icon">
+                            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path d="M9 18h6"/>
+                                <path d="M10 22h4"/>
+                                <path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Khai thác tài sản trí tuệ</h3>
+                        <p class="text-slate mb-0">
+                            Kinh nghiệm thực tiễn từ doanh nghiệp trong thương mại hóa tài sản trí tuệ,
+                            cùng phiên trao đổi, hỏi đáp trực tiếp với chuyên gia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--6. CHƯƠNG TRÌNH HỘI THẢO-->
+    <section id="chuong-trinh" class="py-5 bg-white">
+        <div class="container">
+            <!-- Hàng tiêu đề & Tab chuyển buổi -->
+            <div class="row align-items-end g-3 mb-4">
+                <div class="col-12 col-lg-5">
+                    <span class="eyebrow">Chương trình hội thảo</span>
+                    <h2 class="h1 fw-bold mb-0" style="color: var(--navy-900);">Thứ Năm · 17/12/2026</h2>
+                </div>
+
+        <div class="col-12 col-lg-7">
+          <ul class="nav agenda-tabs justify-content-lg-end" id="agendaTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active" id="morning-tab" data-bs-toggle="tab" data-bs-target="#morning-pane"
+                type="button" role="tab" aria-controls="morning-pane" aria-selected="true">
+                Buổi sáng · Hội thảo (07:30 – 12:00)
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link" id="afternoon-tab" data-bs-toggle="tab" data-bs-target="#afternoon-pane"
+                type="button" role="tab" aria-controls="afternoon-pane" aria-selected="false">
+                Buổi chiều · Tập huấn (14:00 – 16:00)
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-content" id="agendaTabContent">
+        <!-- Tab 1: Buổi sáng -->
+        <div class="tab-pane fade show active" id="morning-pane" role="tabpanel" aria-labelledby="morning-tab" tabindex="0">
+          <div class="row g-3">
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">07:30 – 08:15</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">Đăng ký đại biểu, tham quan gian hàng trưng bày</h3>
+                    <p class="text-slate small mb-0">Phòng Quản lý Khoa học và Hợp tác Quốc tế; Đoàn Thanh niên Nhà trường</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">08:15 – 08:30</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">Phát biểu khai mạc Hội thảo</h3>
+                    <p class="text-slate small mb-0">Đại diện Cục Sở hữu trí tuệ; Ban Giám hiệu IUH</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">08:30 – 09:15</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">
+                      Lộ trình bảo hộ sáng chế, giải pháp hữu ích, kiểu dáng công nghiệp và nhãn hiệu: điều kiện, thủ tục, những sai lầm thường gặp
+                    </h3>
+                    <p class="text-slate small mb-0">
+                      <strong>Ông Lê Văn Tùng</strong> — Thẩm định viên sáng chế, Phòng Điện tử - Viễn thông (Trung tâm Thẩm định Sáng chế), Cục Sở hữu trí tuệ
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">09:15 – 10:00</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">
+                      Quyền sở hữu kết quả nghiên cứu trong hợp tác giữa sinh viên, giảng viên và doanh nghiệp: đồ án, thực tập, hợp tác đề tài và bảo vệ ý tưởng khởi nghiệp
+                    </h3>
+                    <p class="text-slate small mb-0">
+                      <strong>Bà Bùi Khánh Linh</strong> — Chuyên viên Trung tâm Nghiên cứu, Đào tạo và Hỗ trợ, Tư vấn, Cục Sở hữu trí tuệ
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item agenda-item-break">
+                <div class="row g-3 align-items-center">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">10:00 – 10:15</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-0" style="color: var(--navy-900);">Nghỉ giải lao</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">10:15 – 11:00</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">Kinh nghiệm thực tiễn từ doanh nghiệp về khai thác tài sản trí tuệ</h3>
+                    <p class="text-slate small mb-0">Dự kiến — Chuyên gia doanh nghiệp</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">11:00 – 11:45</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">Trao đổi, thảo luận</h3>
+                    <p class="text-slate small mb-0">Ban Giám hiệu và các chuyên gia Cục Sở hữu trí tuệ</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item">
+                <div class="row g-3 align-items-start">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">11:45 – 12:00</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-1" style="color: var(--navy-900);">Kết luận, bế mạc</h3>
+                    <p class="text-slate small mb-0">Ban Tổ chức; Ban Giám hiệu</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <div class="agenda-item agenda-item-break">
+                <div class="row g-3 align-items-center">
+                  <div class="col-12 col-md-3 col-lg-2">
+                    <span class="agenda-time">12:00 – 14:00</span>
+                  </div>
+                  <div class="col-12 col-md-9 col-lg-10">
+                    <h3 class="h6 fw-bold mb-0" style="color: var(--navy-900);">Nghỉ trưa</h3>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Buổi chiều -->
+        <div class="tab-pane fade" id="afternoon-pane" role="tabpanel" aria-labelledby="afternoon-tab" tabindex="0">
+          <div class="row g-4">
+            <div class="col-12">
+              <div class="agenda-item agenda-item-break">
+                <div class="row align-items-center g-2 mb-2">
+                  <div class="col-auto">
+                    <span class="agenda-time">14:00 – 16:00</span>
+                  </div>
+                  <div class="col-auto">
+                    <span class="badge bg-primary-subtle" style="color: var(--navy-900);">Lớp tập huấn thực hành</span>
+                  </div>
+                </div>
+                <h3 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Buổi chiều — Lớp tập huấn: Đưa kiến thức vào thực hành</h3>
+                <p class="text-slate mb-0">
+                  Hướng dẫn thực hành trực tiếp bởi các chuyên gia Cục Sở hữu trí tuệ:
+                  <strong>Ông Lê Văn Tùng</strong> và <strong>Bà Bùi Khánh Linh</strong>.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <div class="topic-card">
+                <span class="badge text-bg-light mb-2" style="color: var(--navy-900);">Nội dung 01</span>
+                <h4 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Kỹ năng viết bản mô tả sáng chế</h4>
+                <p class="text-slate mb-0">
+                  Thực hành cấu trúc, trình bày yêu cầu bảo hộ và hoàn thiện bản mô tả sáng chế trong hồ sơ đăng ký.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <div class="topic-card">
+                <span class="badge text-bg-light mb-2" style="color: var(--navy-900);">Nội dung 02</span>
+                <h4 class="h5 fw-bold mb-2" style="color: var(--navy-900);">Quy trình nộp đơn và chuyển giao quyền sở hữu</h4>
+                <p class="text-slate mb-0">
+                  Hướng dẫn chi tiết quy trình nộp đơn đăng ký xác lập quyền và thủ tục chuyển giao quyền sở hữu trí tuệ.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BÊN LỀ HỘI THẢO & THÔNG TIN THAM DỰ -->
+  <section class="py-5" style="background-color: var(--bg-ice);">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Cột trái: Bên lề hội thảo -->
+        <div class="col-12 col-lg-6">
+          <div class="info-panel">
+            <span class="eyebrow">Bên lề hội thảo</span>
+            <h2 class="h3 fw-bold mb-3" style="color: var(--navy-900);">Thêm kết nối. Thêm trải nghiệm.</h2>
+            <div class="p-3 rounded-3 border" style="background-color: var(--bg-ice); border-color: var(--border-light) !important;">
+              <h3 class="h5 fw-bold mb-1" style="color: var(--navy-900);">Gian hàng trưng bày</h3>
+              <p class="text-slate mb-0">
+                Khám phá các sản phẩm tài sản trí tuệ, kết quả nghiên cứu và sáng tạo tiêu biểu ngay tại khu vực sảnh hội thảo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột phải: Thông tin tham dự -->
+        <div class="col-12 col-lg-6">
+          <div class="info-panel">
+            <span class="eyebrow">Thông tin tham dự</span>
+            <h2 class="h3 fw-bold mb-3" style="color: var(--navy-900);">Gặp gỡ tại IUH</h2>
+            <p class="mb-2">
+              <span class="badge text-bg-primary">Tham dự trực tiếp</span>
+            </p>
+            <p class="fw-semibold mb-1" style="color: var(--navy-900);">
+              Hội trường E3.2 — Trường Đại học Công nghiệp TP. Hồ Chí Minh
+            </p>
+            <p class="text-slate mb-3">
+              12 Nguyễn Văn Bảo, phường Hạnh Thông, TP. Hồ Chí Minh
+            </p>
+            <p class="text-slate small mb-0">
+              Đón tiếp đại biểu từ <strong>07:30</strong> · Khai mạc chính thức lúc <strong>08:15</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. BANNER ĐĂNG KÝ (CTA)-->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="row justify-content-center text-center">
+        <div class="col-12 col-lg-8">
+          <span class="eyebrow eyebrow-light">Hội thảo SHTT 2026</span>
+          <h2 class="h1 fw-bold mb-3">Cùng mở rộng giá trị của những ý tưởng sáng tạo.</h2>
+          <p class="text-white-50 mb-4">Vui lòng đăng ký trước ngày 12/12/2026.</p>
+          <a href="#" class="btn btn-gold btn-lg px-4">Đăng ký tham dự</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--9. THÔNG TIN LIÊN HỆ -->
+  <section id="lien-he" class="py-5 bg-white">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-6">
+          <span class="eyebrow">Thông tin liên hệ</span>
+          <h2 class="h1 fw-bold mb-2" style="color: var(--navy-900);">Kết nối với Ban Tổ chức</h2>
+          <p class="text-slate mb-0">
+            Mọi thắc mắc về chương trình và công tác tổ chức, vui lòng liên hệ trực tiếp đơn vị đầu mối của Nhà trường.
+          </p>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <div class="p-4 border rounded-3" style="background-color: var(--bg-ice); border-color: var(--border-light) !important;">
+            <h3 class="h5 fw-bold mb-2" style="color: var(--navy-900);">
+              Phòng Quản lý Khoa học và Hợp tác Quốc tế
+            </h3>
+            <p class="text-slate mb-3">Trường Đại học Công nghiệp TP. Hồ Chí Minh</p>
+            <div class="row align-items-center g-2">
+              <div class="col-auto">
+                <span class="fw-semibold" style="color: var(--navy-900);">
+                  Điện thoại: <a href="tel:02838940390" class="text-decoration-none" style="color: var(--navy-900);">028.38940390</a>
+                </span>
+              </div>
+              <div class="col-auto">
+                <span class="badge bg-white border" style="color: var(--navy-900);">Máy lẻ 278</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row align-items-center g-2">
+        <div class="col-12 col-sm-6">
+          <span>IUH · Hội thảo Sở hữu trí tuệ 2026</span>
+        </div>
+        <div class="col-12 col-sm-6 text-sm-end">
+          <a href="#dau-trang" class="text-decoration-none fw-semibold" style="color: var(--navy-900);">Về đầu trang &uarr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
